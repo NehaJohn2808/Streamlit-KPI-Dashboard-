@@ -1,0 +1,11 @@
+Order_ID,Date,Region,Category,Sales,Profit
+1001,2025-01-05,North,Electronics,50000,10000
+1002,2025-01-10,South,Furniture,30000,5000
+1003,2025-02-01,East,Electronics,45000,9000
+1004,2025-02-15,West,Clothing,20000,4000
+1005,2025-03-10,North,Furniture,35000,7000
+1006,2025-03-25,South,Clothing,25000,5000
+1007,2025-04-05,East,Electronics,60000,12000
+1008,2025-04-20,West,Furniture,40000,8000
+1009,2025-05-10,North,Clothing,30000,6000
+1010,2025-05-25,South,Electronics,55000,11000
